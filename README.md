@@ -68,7 +68,7 @@ alt="Full Stack Development — FastAPI, React, SQL, AWS, Python, Java, PostgreS
 
 <div align="center">
 
-<img src="./assets/terminal.svg" width="100%" alt="Terminal card: Aman Antuley, Software Engineer and AI/ML Developer in Navi Mumbai. Published researcher, SIH 2025 and Meta hackathon finalist, 850+ LeetCode problems solved, open to work." />
+<img src="./terminal.svg" width="100%" alt="Terminal card: Aman Antuley, Software Engineer and AI/ML Developer in Navi Mumbai. Published researcher, SIH 2025 and Meta hackathon finalist, 850+ LeetCode problems solved, open to work." />
 
 </div>
 
